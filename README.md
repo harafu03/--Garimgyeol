@@ -2,6 +2,83 @@
 
 엑셀과 CSV 파일의 개인정보를 브라우저에서 탐지하고 가리는 무료 한국어 웹서비스입니다. 고객 명단과 업무 데이터를 공유하기 전에 원본과 변환 결과를 비교하고, 검토한 값을 새 파일로 내려받을 수 있습니다.
 
+## 최종 결과
+
+샘플 XLSX의 두 시트에서 값이 있는 셀 34개를 검사해 개인정보 후보가 있는 셀 21개를 찾았습니다. 주문 시트의 고객명에 가명 치환을 적용한 뒤 파일 전체에서 21개 셀이 바뀌었습니다. 다운로드한 XLSX를 다시 열어 같은 고객의 두 주문에 `PERSON_001`이 유지되고, 연락처가 `010-****-1234`로 저장된 것을 확인했습니다. [캡처에 사용한 합성 XLSX](public/samples/customers.xlsx)
+
+### 홈
+
+![홈 화면의 파일 처리 시작 버튼과 마스킹 전후 예시](docs/screenshots/home.png)
+
+### 파일 처리 화면
+
+각 단계를 펼치면 같은 파일을 처리하는 과정을 볼 수 있습니다.
+
+<details>
+<summary>1. 파일 선택</summary>
+
+![파일 선택 영역과 CSV 인코딩 설정](docs/screenshots/workspace-file.png)
+
+</details>
+
+<details>
+<summary>2. 개인정보 탐지</summary>
+
+![두 시트의 검사 셀 34개와 탐지 셀 21개를 표시한 분석 결과](docs/screenshots/workspace-detection.png)
+
+</details>
+
+<details>
+<summary>3. 변환 규칙 설정</summary>
+
+![주문 시트 고객명의 변환 방식을 가명 치환으로 선택한 화면](docs/screenshots/workspace-rules.png)
+
+</details>
+
+<details>
+<summary>4. 결과 미리보기</summary>
+
+![원본 고객명과 가명, 변환 전후 연락처를 나란히 표시한 표](docs/screenshots/workspace-preview.png)
+
+</details>
+
+<details>
+<summary>5. 다운로드</summary>
+
+![변경된 셀 21개와 잔존 후보 0개를 표시한 XLSX 및 CSV 다운로드 화면](docs/screenshots/workspace-download.png)
+
+</details>
+
+### 안내 및 오류 페이지
+
+<details>
+<summary>사용 가이드</summary>
+
+![파일 선택부터 결과 저장까지 설명하는 사용 안내](docs/screenshots/guide.png)
+
+</details>
+
+<details>
+<summary>개인정보 처리 안내</summary>
+
+![작업 메모리와 로컬 저장소의 사용 범위](docs/screenshots/privacy.png)
+
+</details>
+
+<details>
+<summary>이용 안내</summary>
+
+![결과 공유 전 검토 사항과 파일 지원 범위](docs/screenshots/terms.png)
+
+</details>
+
+<details>
+<summary>페이지를 찾을 수 없음</summary>
+
+![잘못된 주소에서 홈으로 돌아갈 수 있는 화면](docs/screenshots/not-found.png)
+
+</details>
+
 ## 로컬 실행
 
 Node.js 24를 권장하며 22.12 이상이 필요합니다.
@@ -52,7 +129,6 @@ npm audit --audit-level=moderate
 
 ## 문서
 
-- [프로젝트 명세](docs/PROJECT.md)
 - [아키텍처](docs/ARCHITECTURE.md)
 - [개인정보 및 보안 설계](docs/SECURITY.md)
 - [위협 모델](docs/THREAT_MODEL.md)
