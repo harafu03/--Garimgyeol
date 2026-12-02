@@ -1,0 +1,73 @@
+{
+  "name": "datamask-kr",
+  "version": "0.1.0",
+  "description": "가림결 - 개인정보 셀 자동 마스킹",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "preview": "vite preview",
+    "build": "vue-tsc --noEmit && vite build && node scripts/seo.mjs",
+    "typecheck": "vue-tsc --noEmit",
+    "e2e": "playwright test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "coverage": "vitest run --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harafu03/--Garimgyeol.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/harafu03/--Garimgyeol/issues"
+  },
+  "homepage": "https://github.com/harafu03/--Garimgyeol#readme",
+  "dependencies": {
+    "@lucide/vue": "^1.85.0",
+    "exceljs": "^4.4.0",
+    "fflate": "^0.8.3",
+    "papaparse": "^5.7.1",
+    "pinia": "^3.0.4",
+    "re2js": "^2.10.0",
+    "saxes": "^6.0.0",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.46",
+    "vue-router": "^4.6.5"
+  },
+  "overrides": {
+    "exceljs": {
+      "uuid": "11.1.1"
+    },
+    "js-beautify": {
+      "glob": "15.0.0",
+      "editorconfig": {
+        "minimatch": "11.0.10"
+      }
+    }
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24",
+    "@types/papaparse": "^5.5.2",
+    "@vitejs/plugin-vue": "^6.1.0",
+    "@vitest/coverage-v8": "^4.1.12",
+    "@vue/test-utils": "2.4.11",
+    "eslint": "^9.39.5",
+    "eslint-plugin-vue": "^10.13.0",
+    "jsdom": "^31.0.1",
+    "prettier": "^3.10.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12",
+    "vue-tsc": "^3.3.14"
+  },
+  "private": true
+}
