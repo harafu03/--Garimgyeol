@@ -5,7 +5,15 @@ import { app } from './config/app'
 
 const dark = ref(false)
 try {
-  dark.value = localStorage.getItem('datamask-theme') === 'dark'
+  const theme = localStorage.getItem('garimgyeol-theme')
+  const previousTheme = localStorage.getItem('datamask-theme')
+  dark.value = (theme ?? previousTheme) === 'dark'
+  if (previousTheme !== null) {
+    if (theme === null && (previousTheme === 'light' || previousTheme === 'dark')) {
+      localStorage.setItem('garimgyeol-theme', previousTheme)
+    }
+    localStorage.removeItem('datamask-theme')
+  }
 } catch {
   /* Storage may be disabled. */
 }
@@ -14,7 +22,7 @@ function toggleTheme() {
   dark.value = !dark.value
   document.documentElement.dataset.theme = dark.value ? 'dark' : 'light'
   try {
-    localStorage.setItem('datamask-theme', dark.value ? 'dark' : 'light')
+    localStorage.setItem('garimgyeol-theme', dark.value ? 'dark' : 'light')
   } catch {
     /* Theme still works for this visit. */
   }

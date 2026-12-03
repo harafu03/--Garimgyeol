@@ -1,4 +1,4 @@
-# DataMask KR 프로젝트 최종 기안서 및 개발 명세서
+# 가림결 프로젝트 최종 기안서 및 개발 명세서
 
 ## 0. Codex 작업 지시
 
@@ -27,7 +27,7 @@
 
 ## 1.1 프로젝트명
 
-DataMask KR (임시 명칭)
+가림결
 
 브랜드명, 서비스 설명, 외부 링크 등은 중앙 설정 파일에서 관리하여 추후 쉽게 변경할 수 있도록 한다.
 
@@ -844,7 +844,7 @@ JavaScript 및 브라우저의 특성상 물리적 메모리의 완전한 삭제
 # 11. 프로젝트 디렉터리 구조
 
 ```text
-datamask-kr/
+garimgyeol/
 ├── public/
 │   ├── favicon.svg
 │   └── samples/
@@ -1378,7 +1378,7 @@ GitHub Actions에서 다음을 자동 실행한다.
 ```json
 {
   "status": "ok",
-  "service": "datamask-kr",
+  "service": "garimgyeol",
   "version": "0.1.0"
 }
 ```

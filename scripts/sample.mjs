@@ -3,7 +3,7 @@ import Papa from 'papaparse'
 import { readFile } from 'node:fs/promises'
 
 const book = new ExcelJS.Workbook()
-book.creator = 'DataMask KR'
+book.creator = '가림결'
 const content = await readFile('public/samples/customers.csv', 'utf8')
 book.addWorksheet('가상 주문').addRows(Papa.parse(content, { skipEmptyLines: true }).data)
 book.addWorksheet('가상 상담').addRows([

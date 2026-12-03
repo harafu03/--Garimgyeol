@@ -215,7 +215,7 @@ describe('safe files', () => {
     })
     const reloaded = new ExcelJS.Workbook()
     await reloaded.xlsx.load(out as unknown as ExcelJS.Buffer)
-    expect(reloaded.creator).toBe('DataMask KR')
+    expect(reloaded.creator).toBe('가림결')
     expect(reloaded.worksheets.map((s) => s.name)).toEqual(['Sheet 1'])
     const ws = reloaded.worksheets[0]
     expect(Array.from(ws.getColumn(1).values as ExcelJS.CellValue[])).toEqual([

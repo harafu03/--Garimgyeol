@@ -9,11 +9,15 @@ Ubuntu 24.04.5 Codespaces, AMD EPYC 7763 가상 CPU 2개, Node.js 24.22.2, Chrom
 | `npm run lint`                                             | 통과                                                                   |
 | `npm run typecheck`                                        | 통과                                                                   |
 | `npm run coverage`                                         | 단위·통합·컴포넌트 23개 통과. 코어 문장 90.29%, 분기 84.51%, 줄 92.58% |
-| `VITE_SITE_URL=https://datamask.example.com npm run build` | 정적 프로덕션 빌드 통과                                                |
+| `VITE_SITE_URL=https://garimgyeol.example.com npm run build` | 정적 프로덕션 빌드 통과                                                |
 | `npm run e2e -- --workers=1`                               | Chromium의 작업 흐름 2개와 성능 측정 3개 통과                          |
 | `npm audit --audit-level=moderate`                         | 검사 시점 알려진 취약점 0건                                            |
 
 탐지 엔진은 문장 94.61%, 줄 95.45%를 검증했고 변환 엔진은 문장 92.76%, 줄 93.93%를 검증했습니다. 코어 커버리지는 함께 측정한 값이며 탐지 정확도를 의미하지 않습니다.
+
+## 서비스명 변경 검증
+
+빌드된 여섯 페이지의 제목과 공유 미리보기 제목, 샘플 및 내보낸 XLSX의 작성자에서 ‘가림결’을 확인했습니다. Chromium에서 문서용 화면 10장을 다시 캡처하고, 기존 어두운 테마가 새 저장 키로 이전되는 것을 확인했습니다.
 
 ## 합성 CSV 성능
 

@@ -15,7 +15,7 @@ const pages = [
   ['404', '페이지를 찾을 수 없음', '주소를 확인하거나 홈으로 돌아가세요.', true],
 ]
 for (const [path, title, description, privatePage] of pages) {
-  const pageTitle = title + ' | DataMask KR'
+  const pageTitle = title + ' | 가림결'
   const meta = privatePage
     ? '<meta name="robots" content="noindex, nofollow">'
     : origin

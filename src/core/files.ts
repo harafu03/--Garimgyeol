@@ -60,7 +60,7 @@ export async function exportResult(
     ).buffer
   }
   const target = new ExcelJS.Workbook()
-  target.creator = 'DataMask KR'
+  target.creator = '가림결'
   // Generic worksheet names prevent leaking identifiers embedded in source tab names.
   for (const sheet of available) {
     const worksheet = target.addWorksheet('Sheet ' + sheet.id)

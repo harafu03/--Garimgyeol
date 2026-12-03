@@ -1,5 +1,5 @@
 export const app = {
-  name: 'DataMask KR',
+  name: '가림결',
   description: '엑셀과 CSV의 개인정보를 브라우저에서 탐지하고 가리는 무료 도구',
   samples: { csv: '/samples/customers.csv', xlsx: '/samples/customers.xlsx' },
 }
